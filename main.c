@@ -11,7 +11,7 @@ if (t >= 50) {
   t = 0;
 }  if {
  (t >= 50) {
-  tiendien += 100*1734;
+  tiendien += 50*1734;
   t -= 50;
 }  else {
   tiendien += t*1734;
@@ -33,7 +33,7 @@ if (t >= 50) {
 }
   if (t >= 100) {
   tiendien += 100*2834;
-  t -= 010;
+  t -= 100;
 }  else {
   tiendien += t*2834;
   t = 0;
@@ -43,6 +43,10 @@ if (t >= 50) {
 }  else {
   tiendien += t*2834;
   t = 0;}
+    if (t > 0){
+      tiendien += t*2927;
+      t = 0;
+    }
     printf("%d",tiendien);
   return 0;
 } 
