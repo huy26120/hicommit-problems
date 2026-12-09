@@ -9,8 +9,8 @@ if (t >= 50) {
 }  else {
   tiendien += t*1678;
   t = 0;
-}  if {
- (t >= 50) {
+} if (t >= 50) {
+ (t >= 50) 
   tiendien += 50*1734;
   t -= 50;
 }  else {
@@ -49,4 +49,3 @@ if (t >= 50) {
     }
     printf("%d",tiendien);
   return 0;
-} 
