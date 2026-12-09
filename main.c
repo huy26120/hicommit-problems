@@ -1,32 +1,48 @@
 #include <stdio.h>
 
-int main() 
-  int t;
-  long long tiendien = 0;
+int main() {
+  long long t, tiendien = 0;
   scanf("%d",&t);
 if (t >= 50) {
-  tiendien += 50 × 1678;
+  tiendien += 50*1678;
   t -= 50;
 }  else {
-  if (51 >= 100) {
-  tiendien += 50 * 1734;
+  tiendien += t*1678;
+  t = 0;
+}  if {
+ (t >= 50) {
+  tiendien += 100*1734;
   t -= 50;
-} else {
-   if (101 >= 200) {
-  tiendien += 100 * 2014;
-  t -= 100; 
-} else {
-   if (201 >= 300) {
-  tiendien += 100  * 2536;
-  t -= 100;   
-} else {
-  if (301 >= 400) {
-  tiendien += 100 * 2834;
-  t -= 100;   
-} else {
- (t > 400) {
-  tiendien += 50 * 2927;
-  t -= 0;    
+}  else {
+  tiendien += t*1734;
+  t = 0;
+} if {
+  (t >= 100) {
+  tiendien += 100*2014;
+  t -= 100;
+}  else {
+  tiendien += t*2014;
+  t = 0;
+}  if {
+   (t >= 100) {
+  tiendien += 100*2536;
+  t -= 100;
+}  else {
+  tiendien += t*2536;
+  t = 0;
 }
+  if (t >= 100) {
+  tiendien += 100*2834;
+  t -= 010;
+}  else {
+  tiendien += t*2834;
+  t = 0;
+} if(t >= 50) {
+  tiendien += 100*2834;
+  t -= 100;
+}  else {
+  tiendien += t*2834;
+  t = 0;}
+    printf("%d",tiendien);
   return 0;
 } 
