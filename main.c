@@ -3,7 +3,7 @@
 int main() {
   float dtb;
   scanf("%f",&dtb);
- if (dtb => 9 && dtb <= 10 ){
+ if (dtb >= 9 && dtb <= 10 ){
   scanf("A");
 } else if (dtb >=8 && dtb <= 8.9){
   printf("B+");
