@@ -6,6 +6,7 @@ int main() {
   scanf("%d %d %d", &d, &m, &y);
   if (y <= 0 || m < 1 || m > 12) {
   printf("INVALID\n");
+    return 0; 
 } if (m == 1 || m == 3 || m == 5 || m == 7 || m == 8 || m == 10 || m == 12) {
   max_day = 31;
 } else if (m == 4 || m == 6 || m == 9 || m == 11) {
@@ -18,8 +19,10 @@ int main() {
 }
 } if (d >= 1 && d <= max_day) {
   printf("VALID\n");
+      return 0;
 } else {
   printf("INVALID\n");
+      return 0;
 }
   return 0;
 }
