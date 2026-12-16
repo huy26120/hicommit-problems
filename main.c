@@ -2,7 +2,7 @@
 
 int main(){ 
 int a, b, i;
-scanf("%d %d",a, b);
+scanf("%d %d",&a, &b);
   if (a == 0){
   printf("%d",b);
   return 0;
