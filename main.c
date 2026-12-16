@@ -5,7 +5,7 @@ int main() {
   scanf("%d",&n);
   while (n > 0); {
     t = n%10;
-    s++;
+    s = s + t;
     n /=10;
   }
   printf("%d",s);
