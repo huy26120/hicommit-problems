@@ -3,7 +3,7 @@
 int main(){ 
 int a, b, i;
 scanf("%d %d",a, b);
-else if (a == 0){
+  if (a == 0){
   printf("%d",b);
   return 0;
 }
