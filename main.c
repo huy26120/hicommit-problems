@@ -2,7 +2,7 @@
 
 int main() {
   int n, s = 0;
-  scanf("%d",n);
+  scanf("%d",&n);
 do {
    s++;
   n = n / 10;
