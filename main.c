@@ -6,7 +6,7 @@ int main() {
   if (n <= 1){
     printf("No");
   }
-  for ( y = 1,y <= n,y++){
+  for ( y = 1;y <= n;y++){
     if (n % y == 0){
       printf("No");
     }
