@@ -4,15 +4,15 @@ int main() {
   int n, y;
   scanf("%d",&n);
   if (n < 1){
-    printf("No");
+    printf("NO");
     return 0;
   }
   for ( y = 2;y < n;y++){
     if (n % y == 0){
-      printf("No");
+      printf("NO");
       return 0;
     }
   }
-  printf("Yes");
+  printf("YES");
   return 0;
 }
